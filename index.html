@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 Modern UI Components Showcase - karthi06vsbian</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <header class="header">
+      <h1>✨ 10 Modern User Interfaces Collection</h1>
+      <p class="subtitle">Designed & Implemented by <strong>karthi06vsbian</strong> | Tier 1 Beginner Project</p>
+    </header>
+
+    <div class="grid-layout">
+      <!-- 1. Navigation Bar -->
+      <section class="ui-card card-wide">
+        <span class="badge">01. Navigation Bar</span>
+        <nav class="navbar">
+          <div class="logo">⚡ VibrantUI</div>
+          <ul class="nav-links">
+            <li class="active"><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+          <button class="btn btn-sm btn-primary">Get Started</button>
+        </nav>
+      </section>
+
+      <!-- 2. Pricing Card -->
+      <section class="ui-card">
+        <span class="badge">02. Pricing Card</span>
+        <div class="pricing-card">
+          <h3>Pro Plan</h3>
+          <div class="price">$29<span>/month</span></div>
+          <ul>
+            <li>✔ Unlimited Access</li>
+            <li>✔ 100GB Storage</li>
+            <li>✔ 24/7 Priority Support</li>
+          </ul>
+          <button class="btn btn-primary full-width">Subscribe Now</button>
+        </div>
+      </section>
+
+      <!-- 3. Login Modal -->
+      <section class="ui-card">
+        <span class="badge">03. Login Form</span>
+        <div class="login-form">
+          <h3>Welcome Back</h3>
+          <input type="email" placeholder="Email address" class="input-field">
+          <input type="password" placeholder="Password" class="input-field">
+          <button class="btn btn-accent full-width">Sign In</button>
+        </div>
+      </section>
+
+      <!-- 4. Dashboard Stats -->
+      <section class="ui-card">
+        <span class="badge">04. Analytics Stat</span>
+        <div class="stat-box">
+          <div class="stat-title">Monthly Revenue</div>
+          <div class="stat-value">$48,290</div>
+          <div class="stat-trend positive">↑ 12.4% vs last month</div>
+        </div>
+      </section>
+
+      <!-- 5. Profile Card -->
+      <section class="ui-card">
+        <span class="badge">05. Profile Card</span>
+        <div class="profile-card">
+          <div class="avatar">👨‍💻</div>
+          <h4>karthi06vsbian</h4>
+          <p>Full Stack Engineer</p>
+          <div class="social-tags">
+            <span>React</span><span>Node</span><span>Python</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Toast Notification -->
+      <section class="ui-card">
+        <span class="badge">06. Toast System</span>
+        <div class="toast-demo">
+          <button class="btn btn-secondary" onclick="triggerToast()">Trigger Toast 🔔</button>
+          <div id="toast" class="toast">Action completed successfully!</div>
+        </div>
+      </section>
+
+      <!-- 7. Accordion FAQ -->
+      <section class="ui-card">
+        <span class="badge">07. Accordion FAQ</span>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-header">What technologies are used? <span>+</span></button>
+            <div class="accordion-content">HTML5, CSS3 Glassmorphism, and Vanilla JavaScript.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Theme Switcher -->
+      <section class="ui-card">
+        <span class="badge">08. Theme Toggle</span>
+        <div class="theme-box">
+          <span>Dark Mode</span>
+          <label class="switch">
+            <input type="checkbox" id="theme-toggle" checked>
+            <span class="slider round"></span>
+          </label>
+        </div>
+      </section>
+
+      <!-- 9. File Upload -->
+      <section class="ui-card">
+        <span class="badge">09. File Dropzone</span>
+        <div class="dropzone">
+          <p>📁 Drag & Drop files here or <span>Browse</span></p>
+        </div>
+      </section>
+
+      <!-- 10. Search Input -->
+      <section class="ui-card">
+        <span class="badge">10. Search Auto-complete</span>
+        <div class="search-box">
+          <input type="text" placeholder="Search components..." class="input-field">
+        </div>
+      </section>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
